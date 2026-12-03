@@ -97,7 +97,7 @@ export function Lives() {
               quando a Coleção Nova Era for liberada e não perder o cupom de
               48%.
             </p>
-            <EventButton>Entrar no grupo VIP agora ↗</EventButton>
+            <EventButton>Entrar no grupo VIP agora</EventButton>
             <p className="text-sm font-normal leading-relaxed text-pine/60">
               O desconto de 48% é válido para a Coleção Nova Era somente
               durante as lives do evento, com o uso do cupom divulgado ao vivo,

@@ -64,7 +64,7 @@ export function Hero() {
 
             <div className="mt-7 lg:mt-9">
               <EventButton className="px-7 py-3.5 text-[11px] sm:px-9 sm:text-xs lg:px-11 lg:py-[1.1rem] lg:text-[13px]">
-                Entrar agora no grupo VIP ↗
+                Entrar agora no grupo VIP
               </EventButton>
             </div>
             <p className="mt-5 max-w-lg text-[13px] font-normal leading-relaxed text-cream/75 [text-shadow:0_1px_10px_rgba(0,0,0,0.35)] lg:mt-6 lg:text-[0.9rem]">
